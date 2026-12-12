@@ -31,11 +31,10 @@ while True:
     msg=input("Server > ") 
     c.send(msg.encode())
 ```
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ade6ef45-b0ac-43a6-9537-318a5dd44d72" />
 
 ## OUPUT
-<img width="1051" height="221" alt="image" src="https://github.com/user-attachments/assets/a0521fe4-9b94-47ab-8fde-0db5d2a0f9b1" />
-<img width="1061" height="212" alt="image" src="https://github.com/user-attachments/assets/7d9a098a-a98b-4a31-8551-1dad8aa00a4f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/54eb6a27-2f8c-4f4f-bb3d-7898a45d0244" />
+
 
 ## RESULT
 Thus, the python program for creating Chat using TCP Sockets Links was successfully 
